@@ -25,7 +25,7 @@ app.post(
 // connecting with frontend
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: "https://noteshub-1-odl2.onrender.com",
     credentials: true,
     methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
   }),
